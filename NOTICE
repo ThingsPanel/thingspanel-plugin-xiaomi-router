@@ -1,0 +1,12 @@
+This connector is distributed under GPL-3.0-only. See LICENSE.
+
+Upstream project: Feiyudevs/MiHomeHub
+Reference revision: a73bd5937b8a4578ea0eda41739b5fb4fdfba292
+Relevant upstream source: Services/RouterLocalProbe.cs
+Upstream copyright: Copyright (C) 2026 Feiyu
+Upstream license: GPL-3.0-only
+
+Modifications in this connector:
+- Reimplemented the local read-only init_info/fac_info probe in Go.
+- Added configurable single-host access, response and identity validation, bounded timeouts, ThingsPanel Schema/Discover/Collect functions, simulator and tests.
+- No upstream source file was copied verbatim into this connector.

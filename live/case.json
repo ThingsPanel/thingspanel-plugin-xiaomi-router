@@ -1,0 +1,15 @@
+{
+  "config": {
+    "source_id": "lab-xiaomi-router",
+    "host": "sim-xiaomi-router",
+    "port": 18080,
+    "timeout_ms": 1500,
+    "router_id": "sim-router-01"
+  },
+  "remote_id": "sim-router-01",
+  "expected": {
+    "wifi_24_enabled": 1,
+    "wifi_5_enabled": 1
+  },
+  "boundary": "使用 live/sim.py 提供的本地 HTTP init_info/fac_info；模拟器绑定 0.0.0.0:18080。测试机需将 sim-xiaomi-router 解析到模拟器地址。仅验证路由器本地无登录只读接口，不代表所有固件兼容。"
+}
