@@ -1,4 +1,6 @@
-# ThingsPanel 小米路由器只读插件
+# ThingsPanel 小米路由器插件
+
+[在 ThingsPanel 资源中心查看小米路由器局域网的接入说明](https://r.thingspanel.cn/marketplace/plugins/device/xiaomi-router)
 
 该插件通过 ThingsPanel 连接器运行时读取一台已授权小米路由器的本地 Web 信息接口。当前只支持上游 `RouterLocalProbe` 使用的两个只读接口：`init_info` 用于确认路由器 ID，`fac_info` 用于读取 2.4GHz 和 5GHz Wi-Fi 名称。插件不登录、不执行命令、不修改路由器设置，也不扫描局域网；配置的主机名/IP 是唯一访问目标。
 
